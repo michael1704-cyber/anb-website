@@ -1,0 +1,59 @@
+/* Bausteine des ANB-Designs. Farben kommen aus theme.json. */
+:root{--anb-shadow:0 8px 28px rgba(22,32,46,.07);--anb-line:var(--wp--preset--color--linie)}
+.anb-card{background:#fff;border:1px solid var(--anb-line);border-radius:28px;box-shadow:var(--anb-shadow)}
+.anb-card--klein{border-radius:20px}
+.anb-icon{width:56px;height:56px;border-radius:50%;background:var(--wp--preset--color--blau);display:flex;align-items:center;justify-content:center;flex:none}
+.anb-icon svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.anb-icon--gross{width:112px;height:112px}.anb-icon--gross svg{width:56px;height:56px;stroke-width:1.5}
+.anb-nummer{font-size:.875rem;font-weight:700;color:var(--wp--preset--color--blau);margin:0}
+.anb-haken{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.5rem 1.25rem}
+.anb-haken li{position:relative;padding-left:30px;font-size:.9375rem}
+.anb-haken li::before{content:"";position:absolute;left:0;top:.2em;width:20px;height:20px;background:no-repeat center/20px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231d4f9b' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E")}
+.anb-links{list-style:none;padding:0;margin:0}
+.anb-links li{border-top:1px solid #edf1f6}
+.anb-links a{display:flex;justify-content:space-between;padding:10px 2px;font-weight:600;font-size:.9375rem}
+.anb-links a::after{content:"→"}
+.anb-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.anb-chips a,.anb-chips span{display:inline-block;padding:8px 14px;border:1px solid #c9d6ea;border-radius:999px;color:var(--wp--preset--color--blau);font-weight:600;font-size:.9375rem;background:#fff}
+.anb-zahl{font-size:2.125rem;font-weight:800;letter-spacing:-.02em;color:var(--wp--preset--color--blau);line-height:1.2;margin:0}
+.anb-suche{display:flex;gap:8px;max-width:560px;padding:8px;background:#fff;border:1px solid #e4e8ee;border-radius:20px;box-shadow:0 10px 30px rgba(22,32,46,.06)}
+.anb-suche input{flex:1;min-width:0;border:0;outline:none;padding:12px 16px;font:inherit;background:transparent}
+.anb-suche button{border:0;border-radius:14px;padding:0 24px;background:var(--wp--preset--color--blau);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.anb-suche input:focus-visible,.anb-suche button:focus-visible{outline:2px solid var(--wp--preset--color--akzent);outline-offset:2px}
+.anb-badge{display:inline-block;padding:6px 14px;border:1px solid #c9d6ea;border-radius:999px;color:var(--wp--preset--color--blau);font-weight:700;font-size:.875rem}
+.anb-header{border-bottom:1px solid var(--anb-line)}
+.anb-leistung{overflow:hidden}
+.anb-leistung .anb-leistung__bild{display:flex;align-items:center;justify-content:center;min-height:200px}
+.anb-hinweis{font-size:.875rem;font-weight:600;color:var(--wp--preset--color--grau)}
+/* Amtsblatt-Finder */
+.anb-finder{display:flex;flex-wrap:wrap;gap:2.5rem;padding:2.5rem}
+.anb-finder__wahl{flex:1 1 320px}
+.anb-finder__wahl select{width:100%;max-width:360px;padding:14px 16px;border:1px solid #d5dbe4;border-radius:14px;background:#fff;font:inherit}
+.anb-finder__ergebnis{flex:1 1 420px;padding:1.75rem}
+.anb-finder__ergebnis dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 24px;margin:0 0 1.5rem;font-size:.9375rem}
+.anb-finder__ergebnis dt{color:#5a6676}.anb-finder__ergebnis dd{margin:0;font-weight:700}
+.anb-finder__name{font-size:1.75rem;font-weight:800;color:var(--wp--preset--color--blau);margin:0 0 1rem}
+.anb-finder__aktionen{display:flex;flex-wrap:wrap;gap:8px}
+.anb-finder__aktionen a{padding:10px 18px;border-radius:999px;font-weight:700;font-size:.9375rem;border:1px solid #c9d6ea}
+.anb-finder__aktionen a:first-child{background:var(--wp--preset--color--blau);color:#fff;border-color:var(--wp--preset--color--blau)}
+@media (max-width:600px){.anb-finder{padding:1.5rem}.anb-finder__ergebnis dl{grid-template-columns:1fr}}
+/* Layout-Helfer für Muster */
+.anb-sektion{padding-block:clamp(2rem,5vw,3.5rem)}
+.anb-pad{padding:28px}.anb-pad-gross{padding:clamp(24px,4vw,40px)}
+.anb-bildplatz{background:var(--wp--preset--color--hell);border-radius:32px;min-height:340px;display:flex;align-items:center;justify-content:center;color:var(--wp--preset--color--grau);text-align:center;padding:24px}
+.anb-bildplatz img{border-radius:32px}
+.anb-logo img{display:block;height:58px;width:auto}
+.anb-header{padding-block:12px}
+.anb-text-akzent{color:var(--wp--preset--color--akzent)}
+.anb-grau{color:var(--wp--preset--color--grau)}
+.anb-footer{border-top:1px solid var(--anb-line);font-size:.9375rem;color:var(--wp--preset--color--grau)}
+.anb-footer h3{font-size:1rem;margin-bottom:.5rem}
+.anb-footer p{margin:0}
+.anb-unterzeile{border-top:1px solid var(--anb-line);text-align:center;font-size:.875rem;padding-block:1rem}
+.anb-karte-titel{font-size:1.3125rem!important;margin:.125rem 0 .25rem!important}
+.anb-kachel{text-decoration:none;display:block;height:100%}
+.anb-leistung__inhalt{padding:32px 36px}
+.screen-reader-text{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(1px,1px,1px,1px)}
+.anb-zahlen{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.25rem}
+.anb-zahlen>*{margin:0!important}
+@media (max-width:781px){.anb-zahlen{grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}.anb-zahlen .anb-zahl{font-size:1.625rem}.anb-leistung .anb-leistung__bild{min-height:140px}.anb-leistung__inhalt{padding:24px}}

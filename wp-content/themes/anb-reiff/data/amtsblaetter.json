@@ -1,0 +1,263 @@
+{
+  "_hinweis": "Startdaten von anb-reiff.de/der-anb-verlag (Stand 12/2026). Die Zuordnung Ort -> Gebiet ist abgeleitet und muss vom Verlag geprüft werden. Nach dem Import werden die Daten in WordPress unter 'Amtsblätter' gepflegt.",
+  "epaper": "https://anb-publish.blaetterkatalog.de/",
+  "gebiete": {
+    "achertal-hanauerland": {
+      "name": "Achertal & Hanauerland",
+      "berater": "Monika Kugler",
+      "telefon": "0781 / 504-1453"
+    },
+    "lahr": {
+      "name": "Lahr & Umland",
+      "berater": "Alexander Erb",
+      "telefon": "07821 / 920990-11"
+    },
+    "oberes-kinzigtal": {
+      "name": "Oberes Kinzigtal",
+      "berater": "Andrea Haberstroh",
+      "telefon": "0781 / 504-1462"
+    },
+    "offenburg": {
+      "name": "Offenburg & Umland",
+      "berater": "Silke Wickert",
+      "telefon": "0781 / 504-1452"
+    },
+    "renchtal": {
+      "name": "Renchtal",
+      "berater": "Sabine Höfler",
+      "telefon": "0781 / 504-1451"
+    },
+    "vorderes-kinzigtal": {
+      "name": "Vorderes Kinzigtal",
+      "berater": "Lorena Sperduto-Falk",
+      "telefon": "0781 / 504-1454"
+    }
+  },
+  "orte": [
+    {
+      "name": "Achern",
+      "tag": "freitags",
+      "gebiet": "achertal-hanauerland"
+    },
+    {
+      "name": "Alpirsbach",
+      "tag": "freitags",
+      "gebiet": "oberes-kinzigtal"
+    },
+    {
+      "name": "Appenweier",
+      "tag": "freitags",
+      "gebiet": "offenburg"
+    },
+    {
+      "name": "Auenheim",
+      "tag": "donnerstags",
+      "gebiet": "achertal-hanauerland"
+    },
+    {
+      "name": "Bad Peterstal-Griesbach",
+      "tag": "freitags",
+      "gebiet": "renchtal"
+    },
+    {
+      "name": "Berghaupten",
+      "tag": "freitags",
+      "gebiet": "vorderes-kinzigtal"
+    },
+    {
+      "name": "Bodersweier",
+      "tag": "donnerstags",
+      "gebiet": "achertal-hanauerland"
+    },
+    {
+      "name": "Bohlsbach",
+      "tag": "freitags",
+      "gebiet": "offenburg"
+    },
+    {
+      "name": "Durbach",
+      "tag": "freitags",
+      "gebiet": "offenburg"
+    },
+    {
+      "name": "Elgersweier",
+      "tag": "freitags",
+      "gebiet": "offenburg"
+    },
+    {
+      "name": "Fessenbach",
+      "tag": "freitags",
+      "gebiet": "offenburg"
+    },
+    {
+      "name": "Friesenheim",
+      "tag": "donnerstags",
+      "gebiet": "lahr"
+    },
+    {
+      "name": "Gengenbach",
+      "tag": "freitags",
+      "gebiet": "vorderes-kinzigtal"
+    },
+    {
+      "name": "Goldscheuer",
+      "tag": "freitags",
+      "gebiet": "achertal-hanauerland"
+    },
+    {
+      "name": "Gottswald-Gemeinden",
+      "tag": "freitags",
+      "gebiet": "offenburg"
+    },
+    {
+      "name": "Haslach",
+      "tag": "freitags",
+      "gebiet": "oberes-kinzigtal"
+    },
+    {
+      "name": "Hausach",
+      "tag": "donnerstags",
+      "gebiet": "oberes-kinzigtal"
+    },
+    {
+      "name": "Hohberg",
+      "tag": "freitags",
+      "gebiet": "offenburg"
+    },
+    {
+      "name": "Kappel-Grafenhausen",
+      "tag": "donnerstags",
+      "gebiet": "lahr"
+    },
+    {
+      "name": "Kippenheim",
+      "tag": "donnerstags",
+      "gebiet": "lahr"
+    },
+    {
+      "name": "Kork",
+      "tag": "donnerstags",
+      "gebiet": "achertal-hanauerland"
+    },
+    {
+      "name": "Kuhbach (Lahr)",
+      "tag": "donnerstags",
+      "gebiet": "lahr"
+    },
+    {
+      "name": "Lautenbach",
+      "tag": "freitags",
+      "gebiet": "renchtal"
+    },
+    {
+      "name": "Mahlberg",
+      "tag": "freitags",
+      "gebiet": "lahr"
+    },
+    {
+      "name": "Meißenheim",
+      "tag": "donnerstags",
+      "gebiet": "lahr"
+    },
+    {
+      "name": "Mietersheim (Lahr)",
+      "tag": "donnerstags",
+      "gebiet": "lahr"
+    },
+    {
+      "name": "Neuried",
+      "tag": "freitags",
+      "gebiet": "offenburg"
+    },
+    {
+      "name": "Oberkirch",
+      "tag": "freitags",
+      "gebiet": "renchtal"
+    },
+    {
+      "name": "Ohlsbach",
+      "tag": "donnerstags",
+      "gebiet": "vorderes-kinzigtal"
+    },
+    {
+      "name": "Oppenau",
+      "tag": "freitags",
+      "gebiet": "renchtal"
+    },
+    {
+      "name": "Ortenberg",
+      "tag": "freitags",
+      "gebiet": "vorderes-kinzigtal"
+    },
+    {
+      "name": "Reichenbach (Lahr)",
+      "tag": "donnerstags",
+      "gebiet": "lahr"
+    },
+    {
+      "name": "Renchen",
+      "tag": "freitags",
+      "gebiet": "renchtal"
+    },
+    {
+      "name": "Rheinau",
+      "tag": "donnerstags",
+      "gebiet": "achertal-hanauerland"
+    },
+    {
+      "name": "Rust",
+      "tag": "donnerstags",
+      "gebiet": "lahr"
+    },
+    {
+      "name": "Sasbach",
+      "tag": "freitags",
+      "gebiet": "achertal-hanauerland"
+    },
+    {
+      "name": "Schiltach",
+      "tag": "donnerstags",
+      "gebiet": "oberes-kinzigtal"
+    },
+    {
+      "name": "Schuttertal",
+      "tag": "freitags",
+      "gebiet": "lahr"
+    },
+    {
+      "name": "Seelbach",
+      "tag": "freitags",
+      "gebiet": "lahr"
+    },
+    {
+      "name": "Sulz (Lahr)",
+      "tag": "donnerstags",
+      "gebiet": "lahr"
+    },
+    {
+      "name": "Willstätt",
+      "tag": "freitags",
+      "gebiet": "achertal-hanauerland"
+    },
+    {
+      "name": "Windschläg",
+      "tag": "donnerstags",
+      "gebiet": "offenburg"
+    },
+    {
+      "name": "Wolfach",
+      "tag": "donnerstags",
+      "gebiet": "oberes-kinzigtal"
+    },
+    {
+      "name": "Zell-Weierbach",
+      "tag": "freitags",
+      "gebiet": "offenburg"
+    },
+    {
+      "name": "Zunsweier",
+      "tag": "freitags",
+      "gebiet": "offenburg"
+    }
+  ]
+}
